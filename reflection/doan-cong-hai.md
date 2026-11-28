@@ -2,7 +2,7 @@
 
 1. **Vai trò + phần mình làm:**
    Thành viên nhóm, phụ trách bằng chứng từ người dùng: phỏng vấn, gán nhãn review (`TEAMS.md`, `canvas.md` dòng 7), và ở CP4 là số liệu quy mô cho phần chi phí (`cost/scale-sources.md`).
-   Dòng 1–50 trong `evidence/label_sample.csv` do AI gán nhãn trước, mình kiểm lại từng dòng (commit `f069c85`, nhánh `hai/nhan-1-50`). Kết quả: 13 `co`, 35 `khong`, 2 `khong_ro`, lý do từng dòng ghi ở cột `ghi_chu`. Mình cũng phỏng vấn người ngoài nhóm (`evidence/interviews/P1.md`–`P3.md`: 3 người, ngày 27/11).
+   Dòng 1–50 trong `evidence/label_sample.csv` do AI gán nhãn trước, mình kiểm lại từng dòng (commit `07509d4` trên `main`, lấy từ nhánh `hai/nhan-1-50`). Kết quả: 13 `co`, 35 `khong`, 2 `khong_ro`, lý do từng dòng ghi ở cột `ghi_chu`. Mình cũng phỏng vấn người ngoài nhóm (`evidence/interviews/P1.md`–`P3.md`: 3 người, ngày 27/11).
    Phần khó nhất với mình là phân biệt rạch ròi giữa review chỉ phàn nàn chung (giao chậm, không bấm được nút huỷ trên app) với review thực sự có khiếu nại CSKH không thoả đáng, vì câu chữ của khách thường ngắn, viết tắt hoặc thiếu ngữ cảnh. Khi kiểm nhãn AI gán, đây cũng là chỗ mình phải đọc lại kỹ nhất.
 
 2. **AI hỗ trợ mình thế nào:**
