@@ -208,3 +208,4 @@ flowchart TD
 | 28/11 · sau 14:30 | `TASKS.md`: phân công sau CP4 (reflection từng người, sửa commit trong reflection của Hải, việc không bắt buộc của Lộc) | Chuẩn bị hạn 23:59 (guide 5.3) |
 | 28/11 · sau 14:30 | Thêm `reflection/le-ngoc-khanh.md` | Reflection mỗi người, hạn 23:59 (guide 5.3) |
 | 28/11 · sau 14:30 | `reflection/doan-cong-hai.md`: sửa mã commit dẫn tới (`f069c85` trên nhánh đã đóng → `07509d4` trên `main`), không đổi nội dung | Commit cũ chỉ nằm trên nhánh PR #16 đã đóng, link có thể chết |
+| 28/11 · 16:12 | Thêm [reflection của Nguyễn Quốc Quang Anh](reflection/nguyen-quoc-quang-anh.md). | Ghi lại phần việc cá nhân, cách dùng Codex và bài học từ câu B02. |
